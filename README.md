@@ -4,7 +4,7 @@ Course Code / Subject: ____________________________________
 Student Name: ___________________________________________
 Date: ___________________ Section: _____________________
 
-GitHub Repository URL: [
+GitHub Repository URL: [https://github.com/424005041-afk/sdlc-foundation-lab
 
 PART 1: GITHUB ONBOARDING & SETUP VERIFICATION 
 
